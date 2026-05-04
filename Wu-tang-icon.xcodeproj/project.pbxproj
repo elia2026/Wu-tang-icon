@@ -1,0 +1,570 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		244906B42FA1263E0019DF24 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2449069B2FA126390019DF24 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 244906A22FA126390019DF24;
+			remoteInfo = "Wu-tang-icon";
+		};
+		244906BE2FA1263E0019DF24 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2449069B2FA126390019DF24 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 244906A22FA126390019DF24;
+			remoteInfo = "Wu-tang-icon";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		244906A32FA126390019DF24 /* Wu-tang-icon.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Wu-tang-icon.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		244906B32FA1263E0019DF24 /* Wu-tang-iconTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Wu-tang-iconTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		244906BD2FA1263E0019DF24 /* Wu-tang-iconUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Wu-tang-iconUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		244906D12FA128090019DF24 /* Exceptions for "Wu-tang-icon" folder in "Wu-tang-icon" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 244906A22FA126390019DF24 /* Wu-tang-icon */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		244906A52FA126390019DF24 /* Wu-tang-icon */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				244906D12FA128090019DF24 /* Exceptions for "Wu-tang-icon" folder in "Wu-tang-icon" target */,
+			);
+			path = "Wu-tang-icon";
+			sourceTree = "<group>";
+		};
+		244906B62FA1263E0019DF24 /* Wu-tang-iconTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Wu-tang-iconTests";
+			sourceTree = "<group>";
+		};
+		244906C02FA1263E0019DF24 /* Wu-tang-iconUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Wu-tang-iconUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		244906A02FA126390019DF24 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		244906B02FA1263E0019DF24 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		244906BA2FA1263E0019DF24 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2449069A2FA126390019DF24 = {
+			isa = PBXGroup;
+			children = (
+				244906A52FA126390019DF24 /* Wu-tang-icon */,
+				244906B62FA1263E0019DF24 /* Wu-tang-iconTests */,
+				244906C02FA1263E0019DF24 /* Wu-tang-iconUITests */,
+				244906A42FA126390019DF24 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		244906A42FA126390019DF24 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				244906A32FA126390019DF24 /* Wu-tang-icon.app */,
+				244906B32FA1263E0019DF24 /* Wu-tang-iconTests.xctest */,
+				244906BD2FA1263E0019DF24 /* Wu-tang-iconUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		244906A22FA126390019DF24 /* Wu-tang-icon */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 244906C72FA1263E0019DF24 /* Build configuration list for PBXNativeTarget "Wu-tang-icon" */;
+			buildPhases = (
+				2449069F2FA126390019DF24 /* Sources */,
+				244906A02FA126390019DF24 /* Frameworks */,
+				244906A12FA126390019DF24 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				244906A52FA126390019DF24 /* Wu-tang-icon */,
+			);
+			name = "Wu-tang-icon";
+			packageProductDependencies = (
+			);
+			productName = "Wu-tang-icon";
+			productReference = 244906A32FA126390019DF24 /* Wu-tang-icon.app */;
+			productType = "com.apple.product-type.application";
+		};
+		244906B22FA1263E0019DF24 /* Wu-tang-iconTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 244906CA2FA1263E0019DF24 /* Build configuration list for PBXNativeTarget "Wu-tang-iconTests" */;
+			buildPhases = (
+				244906AF2FA1263E0019DF24 /* Sources */,
+				244906B02FA1263E0019DF24 /* Frameworks */,
+				244906B12FA1263E0019DF24 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				244906B52FA1263E0019DF24 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				244906B62FA1263E0019DF24 /* Wu-tang-iconTests */,
+			);
+			name = "Wu-tang-iconTests";
+			packageProductDependencies = (
+			);
+			productName = "Wu-tang-iconTests";
+			productReference = 244906B32FA1263E0019DF24 /* Wu-tang-iconTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		244906BC2FA1263E0019DF24 /* Wu-tang-iconUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 244906CD2FA1263E0019DF24 /* Build configuration list for PBXNativeTarget "Wu-tang-iconUITests" */;
+			buildPhases = (
+				244906B92FA1263E0019DF24 /* Sources */,
+				244906BA2FA1263E0019DF24 /* Frameworks */,
+				244906BB2FA1263E0019DF24 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				244906BF2FA1263E0019DF24 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				244906C02FA1263E0019DF24 /* Wu-tang-iconUITests */,
+			);
+			name = "Wu-tang-iconUITests";
+			packageProductDependencies = (
+			);
+			productName = "Wu-tang-iconUITests";
+			productReference = 244906BD2FA1263E0019DF24 /* Wu-tang-iconUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2449069B2FA126390019DF24 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					244906A22FA126390019DF24 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					244906B22FA1263E0019DF24 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 244906A22FA126390019DF24;
+					};
+					244906BC2FA1263E0019DF24 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 244906A22FA126390019DF24;
+					};
+				};
+			};
+			buildConfigurationList = 2449069E2FA126390019DF24 /* Build configuration list for PBXProject "Wu-tang-icon" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2449069A2FA126390019DF24;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 244906A42FA126390019DF24 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				244906A22FA126390019DF24 /* Wu-tang-icon */,
+				244906B22FA1263E0019DF24 /* Wu-tang-iconTests */,
+				244906BC2FA1263E0019DF24 /* Wu-tang-iconUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		244906A12FA126390019DF24 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		244906B12FA1263E0019DF24 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		244906BB2FA1263E0019DF24 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2449069F2FA126390019DF24 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		244906AF2FA1263E0019DF24 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		244906B92FA1263E0019DF24 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		244906B52FA1263E0019DF24 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 244906A22FA126390019DF24 /* Wu-tang-icon */;
+			targetProxy = 244906B42FA1263E0019DF24 /* PBXContainerItemProxy */;
+		};
+		244906BF2FA1263E0019DF24 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 244906A22FA126390019DF24 /* Wu-tang-icon */;
+			targetProxy = 244906BE2FA1263E0019DF24 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		244906C52FA1263E0019DF24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		244906C62FA1263E0019DF24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		244906C82FA1263E0019DF24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Wu-tang-icon/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Wu-tang-icon/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.Wu-tang-icon";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		244906C92FA1263E0019DF24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Wu-tang-icon/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Wu-tang-icon/Info.plist";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.Wu-tang-icon";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		244906CB2FA1263E0019DF24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.Wu-tang-iconTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wu-tang-icon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Wu-tang-icon";
+			};
+			name = Debug;
+		};
+		244906CC2FA1263E0019DF24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.Wu-tang-iconTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wu-tang-icon.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Wu-tang-icon";
+			};
+			name = Release;
+		};
+		244906CE2FA1263E0019DF24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.Wu-tang-iconUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Wu-tang-icon";
+			};
+			name = Debug;
+		};
+		244906CF2FA1263E0019DF24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.Wu-tang-iconUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Wu-tang-icon";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2449069E2FA126390019DF24 /* Build configuration list for PBXProject "Wu-tang-icon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				244906C52FA1263E0019DF24 /* Debug */,
+				244906C62FA1263E0019DF24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		244906C72FA1263E0019DF24 /* Build configuration list for PBXNativeTarget "Wu-tang-icon" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				244906C82FA1263E0019DF24 /* Debug */,
+				244906C92FA1263E0019DF24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		244906CA2FA1263E0019DF24 /* Build configuration list for PBXNativeTarget "Wu-tang-iconTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				244906CB2FA1263E0019DF24 /* Debug */,
+				244906CC2FA1263E0019DF24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		244906CD2FA1263E0019DF24 /* Build configuration list for PBXNativeTarget "Wu-tang-iconUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				244906CE2FA1263E0019DF24 /* Debug */,
+				244906CF2FA1263E0019DF24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2449069B2FA126390019DF24 /* Project object */;
+}
